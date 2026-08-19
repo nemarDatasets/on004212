@@ -1,7 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "THINGS-MEG",
+  "description": "THINGS-MEG is part of the multimodal THINGS-data collection, providing magnetoencephalography recordings from a small cohort of participants viewing thousands of naturalistic object images drawn from the THINGS database of 1,854 object concepts. Participants completed 12 MEG sessions with rapid image presentation and an oddball detection task, alongside T1-weighted structural MRI scans for source localization. The dataset enables detailed investigation of the temporal dynamics of visual and semantic object representations in the human brain.",
+  "methods_description": "Participants (N=4) viewed a representative subset of THINGS images across 12 separate MEG sessions, comprising 22,448 unique image presentations of 1,854 object concepts, presented in fast succession (1.5±0.2s) while maintaining central fixation. Participants performed an oddball detection task in response to occasional artificially-generated images, and a subset of 200 images was repeated in each session. Eye movements were monitored during MEG recording to ensure fixation, and T1-weighted MRI scans were acquired separately for cortical source localization.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,6 +19,34 @@
     "Maryam Vaziri-Pashkam": {},
     "Chris I. Baker": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
+      "term": "semantic processing"
+    },
+    {
+      "term": "cognitive neuroscience"
+    },
+    {
+      "term": "THINGS database"
+    },
+    {
+      "term": "source localization"
+    },
+    {
+      "term": "temporal dynamics"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004212.v3.0.0",
@@ -39,11 +69,11 @@
       "relation_type": "References"
     }
   ],
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg",
     "anat"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "1.1 TB (9743 files)"
   ],
@@ -652,26 +682,10 @@
     ".txt",
     ".yml"
   ],
-  "description": "THINGS-MEG is a large-scale magnetoencephalographic dataset comprising neural recordings from 4 participants viewing 22,448 unique images of 1,854 object concepts from the richly-annotated THINGS database. Participants performed an oddball detection task during rapid image presentation (1.5±0.2s) while maintaining central fixation, with eye-tracking monitoring and structural MRI acquired for source localization. This dataset is part of the multimodal THINGS-data initiative, enabling investigation of temporal dynamics of object representations and their relationship to visual and semantic processing.",
-  "methods_description": "Magnetoencephalographic recordings were collected while participants viewed naturalistic object images from the THINGS database presented in fast succession (1.5±0.2s) across 12 sessions. Participants performed an oddball detection task with occasional artificially-generated images to maintain engagement. Eye movements were monitored to ensure central fixation. T1-weighted MRI scans were acquired for cortical source localization.",
-  "keywords": [
+  "funding_references": [
     {
-      "term": "MEG"
-    },
-    {
-      "term": "object recognition"
-    },
-    {
-      "term": "visual processing"
-    },
-    {
-      "term": "semantic processing"
-    },
-    {
-      "term": "brain imaging"
-    },
-    {
-      "term": "neural representations"
+      "funder_name": "National Institute of Mental Health Intramural Research Program",
+      "award_number": "ZIA-MH-002909"
     }
   ],
   "source_hash": "096371e33b6d828d59575aa1373f8167ae33d9809b5aa6bb41341acfdcee8f0c"
