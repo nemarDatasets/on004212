@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "THINGS-MEG",
-  "description": "THINGS-MEG is part of the multimodal THINGS-data collection, providing magnetoencephalography recordings from a small cohort of participants viewing thousands of naturalistic object images drawn from the THINGS database of 1,854 object concepts. Participants completed 12 MEG sessions with rapid image presentation and an oddball detection task, alongside T1-weighted structural MRI scans for source localization. The dataset enables detailed investigation of the temporal dynamics of visual and semantic object representations in the human brain.",
-  "methods_description": "Participants (N=4) viewed a representative subset of THINGS images across 12 separate MEG sessions, comprising 22,448 unique image presentations of 1,854 object concepts, presented in fast succession (1.5±0.2s) while maintaining central fixation. Participants performed an oddball detection task in response to occasional artificially-generated images, and a subset of 200 images was repeated in each session. Eye movements were monitored during MEG recording to ensure fixation, and T1-weighted MRI scans were acquired separately for cortical source localization.",
+  "description": "THINGS-MEG is a magnetoencephalography dataset from the THINGS-data collection, which samples object representations with dense measurements of brain activity and behavior. Four participants viewed photographic images drawn from the THINGS database of 1,854 object concepts over 12 sessions. They performed an oddball detection task while maintaining central fixation. T1-weighted MRI scans are included for cortical source localization.",
+  "methods_description": "Participants (N=4) were scanned with MEG across 12 sessions while viewing 22,448 unique THINGS images of 1,854 objects, presented in fast succession (1.5±0.2 s). They performed an oddball detection task on occasional artificially generated images, and a subset of 200 images was repeated in each session. Eye movements were monitored to ensure central fixation. T1-weighted MRI scans were acquired for source localization.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,30 +21,24 @@
   },
   "keywords": [
     {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
       "term": "MEG"
     },
     {
       "term": "object recognition"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "term": "visual perception"
     },
     {
-      "term": "semantic processing"
+      "term": "natural images"
     },
     {
-      "term": "cognitive neuroscience"
-    },
-    {
-      "term": "THINGS database"
-    },
-    {
-      "term": "source localization"
-    },
-    {
-      "term": "temporal dynamics"
+      "term": "THINGS"
     }
   ],
   "related_identifiers": [
@@ -69,13 +63,19 @@
       "relation_type": "References"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Mental Health Intramural Research Program",
+      "award_number": "ZIA-MH-002909"
+    }
+  ],
   "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg",
     "anat"
   ],
   "sizes": [
-    "1.1 TB (9743 files)"
+    "1.03 TB (11726 files)"
   ],
   "formats": [
     ".DS_Store",
@@ -681,12 +681,6 @@
     ".tsv",
     ".txt",
     ".yml"
-  ],
-  "funding_references": [
-    {
-      "funder_name": "National Institute of Mental Health Intramural Research Program",
-      "award_number": "ZIA-MH-002909"
-    }
   ],
   "source_hash": "096371e33b6d828d59575aa1373f8167ae33d9809b5aa6bb41341acfdcee8f0c"
 }
